@@ -1,0 +1,1 @@
+This project applies machine learning to forecast stock prices using historical data, technical indicators, and news sentiment. The workflow includes data collection, preprocessing, feature selection, model training (regression, decision trees, neural networks), evaluation, and hyperparameter tuning to improve prediction accuracy.
